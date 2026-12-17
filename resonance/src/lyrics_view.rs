@@ -1111,10 +1111,7 @@ impl LyricsView {
         status.add_css_class("compact");
         status.add_css_class("lyrics-status");
         // No transition: a status message must never show over lyrics.
-        let root = gtk::Stack::builder()
-            .hexpand(true)
-            .vexpand(true)
-            .build();
+        let root = gtk::Stack::builder().hexpand(true).vexpand(true).build();
         root.add_named(&canvas, Some("lyrics"));
         root.add_named(&status, Some("status"));
         root.set_visible_child_name("status");
