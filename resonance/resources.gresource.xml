@@ -8,5 +8,7 @@
   </gresource>
   <gresource prefix="/dev/resonance/Player/icons/hicolor/symbolic/actions">
     <file preprocess="xml-stripblanks" alias="resonance-info-symbolic.svg">../data/icons/hicolor/symbolic/actions/resonance-info-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="resonance-songs-symbolic.svg">../data/icons/hicolor/symbolic/actions/resonance-songs-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="resonance-lyrics-symbolic.svg">../data/icons/hicolor/symbolic/actions/resonance-lyrics-symbolic.svg</file>
   </gresource>
 </gresources>

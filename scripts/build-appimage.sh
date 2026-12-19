@@ -79,7 +79,7 @@ fetch_tools() {
 
 check_deps() {
   local missing=()
-  for c in cargo pkg-config glib-compile-schemas file curl sha256sum; do
+  for c in cargo pkg-config glib-compile-schemas xmllint file curl sha256sum; do
     command -v "$c" >/dev/null || missing+=("$c")
   done
   if [ ${#missing[@]} -gt 0 ]; then
